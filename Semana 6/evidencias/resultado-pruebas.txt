@@ -1,0 +1,232 @@
+
+> semana-6@0.0.0 test:coverage
+> jest --coverage --runInBand --no-color
+
+PASS src/tests/ViajesDestino.test.jsx
+  ViajesDestino - consultas GraphQL
+    √ Renderiza el encabezado de servicios de viaje (109 ms)
+    √ Muestra la pestana Vuelos como seleccion inicial (26 ms)
+    √ Muestra un indicador durante la consulta GraphQL (118 ms)
+  ViajesDestino - vuelos
+    √ Muestra los vuelos obtenidos mediante GraphQL (36 ms)
+    √ Muestra correctamente la fecha del vuelo (39 ms)
+    √ Muestra el precio del vuelo en pesos chilenos (29 ms)
+    √ Muestra la cantidad de asientos disponibles (32 ms)
+    √ Muestra correctamente un solo asiento disponible (32 ms)
+    √ Muestra el estado sin disponibilidad para vuelos agotados (33 ms)
+    √ Muestra un mensaje cuando no hay vuelos (29 ms)
+    √ Muestra una alerta cuando falla la consulta de vuelos (32 ms)
+    √ Permite recuperar la consulta de vuelos mediante reintento (93 ms)
+  ViajesDestino - alojamientos
+    √ Permite cambiar de la pestana Vuelos a Hoteles (99 ms)
+    √ Muestra el alojamiento obtenido mediante GraphQL (74 ms)
+    √ Muestra el precio por noche del alojamiento (59 ms)
+    √ Muestra la cantidad de habitaciones disponibles (55 ms)
+    √ Muestra una sola habitacion disponible (48 ms)
+    √ Muestra un alojamiento sin habitaciones disponibles (64 ms)
+  ViajesDestino - fechas de alojamiento
+    √ Muestra el encabezado del periodo de disponibilidad (57 ms)
+    √ Muestra la fecha inicial de disponibilidad (44 ms)
+    √ Muestra la fecha final de disponibilidad (37 ms)
+    √ Utiliza etiquetas semanticas time para las fechas (65 ms)
+    √ Muestra un texto alternativo cuando las fechas no existen (57 ms)
+    √ Muestra las fechas correspondientes a otro destino (48 ms)
+  ViajesDestino - errores de alojamientos
+    √ Muestra un indicador mientras carga los hoteles (326 ms)
+    √ Muestra un mensaje cuando no existen alojamientos (54 ms)
+    √ Muestra una alerta cuando falla la consulta de hoteles (65 ms)
+    √ Permite recuperar la consulta de hoteles mediante reintento (118 ms)
+    √ Permite regresar desde Hoteles a Vuelos (151 ms)
+    √ Muestra la nota sobre datos simulados con fines academicos (37 ms)
+
+PASS src/tests/Destinos.test.jsx
+  Pagina Destinos
+    √ Muestra el encabezado principal del catalogo (41 ms)
+    √ Muestra un indicador mientras carga los destinos (37 ms)
+    √ Renderiza los destinos obtenidos desde el servicio (31 ms)
+    √ Permite buscar destinos por nombre (144 ms)
+    √ Permite buscar destinos por actividad (238 ms)
+    √ La busqueda no distingue mayusculas de minusculas (153 ms)
+    √ Permite filtrar destinos por pais (105 ms)
+    √ Ordena los destinos alfabeticamente de forma ascendente (26 ms)
+    √ Permite ordenar los destinos de forma descendente (112 ms)
+    √ Muestra un mensaje cuando no existen coincidencias (367 ms)
+    √ Permite limpiar los filtros aplicados (162 ms)
+    √ Permite agregar un destino a favoritos (96 ms)
+    √ Permite eliminar un destino de favoritos (92 ms)
+    √ Permite mostrar solamente los destinos favoritos (84 ms)
+    √ Recupera los favoritos guardados anteriormente (27 ms)
+    √ Continua funcionando si los favoritos almacenados son invalidos (36 ms)
+    √ Muestra un mensaje cuando falla el servicio REST (20 ms)
+    √ Detecta una respuesta invalida del servicio REST (31 ms)
+    √ Permite reintentar la consulta despues de un error (104 ms)
+    √ Muestra el estado vacio cuando no existen destinos (22 ms)
+
+PASS src/tests/DetalleDestino.test.jsx
+  Pagina DetalleDestino
+    √ Muestra un indicador mientras carga el destino (33 ms)
+    √ Consulta el destino utilizando el ID de la ruta (26 ms)
+    √ Muestra correctamente el nombre y descripcion del destino (30 ms)
+    √ Muestra las experiencias turisticas del destino (23 ms)
+    √ Entrega el ID numerico al componente de servicios de viaje (10 ms)
+    √ Muestra el estado vacio cuando no existen actividades (21 ms)
+    √ Renderiza actividades entregadas como objetos (28 ms)
+    √ Muestra un texto alternativo para actividades invalidas (24 ms)
+    √ Muestra una alerta cuando el destino no existe (28 ms)
+    √ Permite volver al catalogo cuando ocurre un error (27 ms)
+    √ Permite recuperar el detalle despues de un error (93 ms)
+    √ Cancela la solicitud pendiente al desmontar el componente (1 ms)
+
+PASS src/tests/App.test.jsx
+  Navegacion principal de Horizonte Viajes
+    √ Renderiza la pagina de inicio (21 ms)
+    √ Muestra la navegacion principal (13 ms)
+    √ Permite navegar desde el inicio al catalogo (75 ms)
+    √ Renderiza una ruta dinamica de detalle (6 ms)
+    √ Muestra la pagina 404 para una ruta inexistente (8 ms)
+    √ Permite volver al inicio desde la pagina 404 (63 ms)
+    √ Muestra la informacion del pie de pagina (9 ms)
+
+PASS src/tests/DestinoCard.test.jsx
+  Componente DestinoCard
+    √ Muestra el nombre, pais y descripcion del destino (10 ms)
+    √ Muestra la actividad principal del destino (3 ms)
+    √ Muestra un texto alternativo cuando no existe actividad (2 ms)
+    √ Muestra una imagen con texto alternativo accesible (3 ms)
+    √ Genera el enlace correcto al detalle del destino (4 ms)
+    √ El destino inicialmente no esta marcado como favorito (3 ms)
+    √ Muestra correctamente un destino marcado como favorito (4 ms)
+    √ Ejecuta la funcion de favoritos con el ID correcto (61 ms)
+    √ Permite solicitar la eliminacion de un favorito (58 ms)
+    √ Renderiza el destino aunque no tenga imagen asociada (4 ms)
+
+PASS src/tests/CarruselHero.test.jsx
+  Componente CarruselHero
+    √ Muestra Atacama como primer destino (11 ms)
+    √ Avanza al siguiente destino (11 ms)
+    √ Retrocede al destino anterior de forma circular (9 ms)
+    √ Permite seleccionar directamente un destino (9 ms)
+    √ Actualiza el enlace segun el destino seleccionado (14 ms)
+    √ Avanza automaticamente despues de 6500 milisegundos (4 ms)
+    √ Pausa el carrusel cuando el cursor esta encima (5 ms)
+    √ Reanuda el carrusel cuando el cursor sale (7 ms)
+    √ Respeta la preferencia de movimiento reducido (4 ms)
+    √ Regresa al primer destino despues del ultimo (10 ms)
+
+PASS src/tests/entorno.test.jsx
+  Configuracion del entorno de pruebas
+    √ Jest ejecuta correctamente una prueba basica
+    √ React renderiza correctamente un componente (6 ms)
+    √ Se muestra la descripcion de Semana 6 (2 ms)
+    √ El estado inicial del contador es cero (1 ms)
+    √ El contador se actualiza al presionar el boton (43 ms)
+
+PASS src/tests/IconoHorizonte.test.jsx
+  Componente IconoHorizonte
+    √ Renderiza correctamente el icono destino (2 ms)
+    √ Renderiza correctamente el icono vuelo (2 ms)
+    √ Renderiza correctamente el icono hotel (1 ms)
+    √ Renderiza correctamente el icono experiencia (1 ms)
+    √ Renderiza correctamente el icono aventura (1 ms)
+    √ Renderiza correctamente el icono favorito (1 ms)
+    √ Renderiza correctamente el icono busqueda (1 ms)
+    √ Renderiza correctamente el icono reserva (1 ms)
+    √ Renderiza correctamente el icono equipaje (1 ms)
+    √ Renderiza correctamente el icono playa
+    √ Renderiza correctamente el icono ruta
+    √ Renderiza correctamente el icono crucero (1 ms)
+    √ No renderiza iconos desconocidos (1 ms)
+    √ Utiliza un tamaño predeterminado de 32 pixeles (1 ms)
+    √ Permite personalizar las dimensiones del icono
+    √ Permite agregar una clase CSS personalizada (1 ms)
+    √ Oculta los iconos decorativos de lectores de pantalla (1 ms)
+    √ Permite utilizar textos alternativos accesibles (4 ms)
+
+PASS src/tests/destinosService.test.js
+  Servicio REST - obtenerDestinos
+    √ Obtiene correctamente el listado de destinos (1 ms)
+    √ Utiliza la URL REST correspondiente a Semana 6
+    √ Devuelve un arreglo vacio cuando no existen destinos (1 ms)
+    √ Maneja un error HTTP 500 (1 ms)
+    √ Maneja un error HTTP 503
+    √ Propaga un error de conexion (1 ms)
+    √ Envia la senal de cancelacion de la solicitud
+  Servicio REST - obtenerDestinoPorId
+    √ Obtiene correctamente un destino por su ID (1 ms)
+    √ Construye correctamente la URL del destino
+    √ Maneja un destino inexistente con HTTP 404
+    √ Maneja errores internos del servidor (1 ms)
+    √ Codifica correctamente identificadores especiales
+    √ Entrega la senal AbortSignal a fetch
+    √ Propaga errores de cancelacion de solicitudes (1 ms)
+    √ Propaga errores de respuestas JSON invalidas (1 ms)
+
+PASS src/tests/viajes.test.js
+  Datos mock de vuelos
+    √ Contiene seis vuelos registrados
+    √ Todos los vuelos poseen identificadores unicos (1 ms)
+    √ Todos los vuelos tienen un precio positivo
+    √ Los vuelos poseen fechas validas (1 ms)
+    √ La cantidad de asientos disponibles no es negativa (1 ms)
+  Datos mock de hoteles
+    √ Contiene seis alojamientos registrados
+    √ Todos los hoteles poseen identificadores unicos
+    √ Todos los hoteles tienen un precio por noche positivo
+    √ Las habitaciones disponibles no son negativas (1 ms)
+  Periodos de disponibilidad de alojamientos
+    √ Todos los hoteles tienen fecha de inicio y termino (1 ms)
+    √ Las fechas de disponibilidad tienen formato ISO valido (1 ms)
+    √ La fecha de termino es posterior a la fecha de inicio
+    √ Cada hotel tiene un vuelo asociado al mismo destino
+    √ La fecha del vuelo coincide con el periodo del alojamiento (1 ms)
+    √ El hotel de Atacama tiene el periodo esperado (1 ms)
+
+PASS src/tests/IconoFlecha.test.jsx
+  Componente IconoFlecha
+    √ Renderiza una flecha SVG con valores predeterminados (3 ms)
+    √ Renderiza la direccion derecha (1 ms)
+    √ Renderiza la direccion izquierda (1 ms)
+    √ Renderiza la direccion arriba (1 ms)
+    √ Renderiza la direccion abajo (1 ms)
+    √ Renderiza la direccion siguiente (1 ms)
+    √ Renderiza la direccion anterior (1 ms)
+    √ Permite personalizar el tamaño del icono (1 ms)
+    √ Permite incorporar una clase CSS personalizada (1 ms)
+    √ Utiliza la flecha derecha ante una direccion desconocida
+    √ Mantiene el icono decorativo oculto para lectores de pantalla (2 ms)
+
+PASS src/tests/apolloClient.test.js
+  Configuracion del cliente Apollo
+    √ Exporta correctamente el cliente Apollo (1 ms)
+    √ El cliente corresponde a una instancia de ApolloClient
+    √ Configura un enlace HTTP para GraphQL
+    √ Utiliza la URL GraphQL correspondiente a Semana 6 (1 ms)
+    √ Configura una memoria cache de Apollo
+
+---------------------|---------|----------|---------|---------|-------------------
+File                 | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------|---------|----------|---------|---------|-------------------
+All files            |   93.82 |       88 |    96.7 |   94.53 |                   
+ src                 |     100 |      100 |     100 |     100 |                   
+  App.jsx            |     100 |      100 |     100 |     100 |                   
+ src/components      |    92.7 |    93.13 |   95.34 |    92.7 |                   
+  CarruselHero.jsx   |   91.89 |    85.71 |   90.47 |   91.89 | 150-157           
+  DestinoCard.jsx    |     100 |      100 |     100 |     100 |                   
+  IconoFlecha.jsx    |     100 |      100 |     100 |     100 |                   
+  IconoHorizonte.jsx |     100 |      100 |     100 |     100 |                   
+  ViajesDestino.jsx  |   91.48 |    92.18 |     100 |   91.48 | 80,88,117,489     
+ src/mocks           |     100 |      100 |     100 |     100 |                   
+  viajes.js          |     100 |      100 |     100 |     100 |                   
+ src/pages           |   93.75 |    81.11 |   97.36 |   95.12 |                   
+  Destinos.jsx       |      96 |    89.58 |     100 |   98.59 | 23                
+  DetalleDestino.jsx |      90 |    71.42 |      90 |   89.79 | 331-343           
+  Inicio.jsx         |     100 |      100 |     100 |     100 |                   
+ src/services        |     100 |      100 |     100 |     100 |                   
+  apolloClient.js    |     100 |      100 |     100 |     100 |                   
+  destinosService.js |     100 |      100 |     100 |     100 |                   
+---------------------|---------|----------|---------|---------|-------------------
+Test Suites: 12 passed, 12 total
+Tests:       158 passed, 158 total
+Snapshots:   0 total
+Time:        7.685 s, estimated 9 s
+Ran all test suites.

@@ -1,0 +1,6 @@
+
+> semana-6@0.0.0 lint
+> oxlint
+
+Found 0 warnings and 0 errors.
+Finished in 23ms on 36 files with 104 rules using 12 threads.

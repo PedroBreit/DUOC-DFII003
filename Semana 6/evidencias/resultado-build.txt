@@ -1,0 +1,62 @@
+
+> semana-6@0.0.0 build
+> vite build
+
+[36mvite v8.3.8 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 707 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                             0.81 kB │ gzip:   0.46 kB
+dist/assets/icono-ruta-CeXE62eh.png                        49.65 kB
+dist/assets/icono-hotel-DaIvJaN-.png                       50.25 kB
+dist/assets/icono-equipaje--ipT4gvB.png                    53.52 kB
+dist/assets/icono-destino-CvKvxM8v.png                     58.22 kB
+dist/assets/icono-favorito-BZYDQF8r.png                    58.28 kB
+dist/assets/icono-reserva-DxN60GCf.png                     58.98 kB
+dist/assets/icono-experiencia-DtN0qtJH.png                 59.07 kB
+dist/assets/icono-busqueda-Itx0bxSW.png                    59.73 kB
+dist/assets/icono-vuelo-CDAqoZ3v.png                       64.11 kB
+dist/assets/icono-crucero-C2nOPM1_.png                     67.36 kB
+dist/assets/icono-aventura-BhBH_x7Q.png                    69.95 kB
+dist/assets/icono-playa-Bor3oo5D.png                       75.47 kB
+dist/assets/actividad-tango-CG2OESsq.webp                 169.58 kB
+dist/assets/destino-cancun-BUlrNfIc.webp                  261.36 kB
+dist/assets/actividad-lagunas-altiplanicas-D11_9ZHI.webp  264.49 kB
+dist/assets/hero-atacama-CSy4_62u.webp                    270.01 kB
+dist/assets/actividad-astronomia-atacama-MNabvJOv.webp    282.06 kB
+dist/assets/actividad-cristo-redentor-Deokv4jo.webp       308.68 kB
+dist/assets/hero-rio-BnRiv9YC.webp                        314.37 kB
+dist/assets/hotel-buenos-aires-centro-9AcSSONQ.webp       316.68 kB
+dist/assets/actividad-pan-azucar-iDUAFu7u.webp            322.04 kB
+dist/assets/actividad-valle-luna-CItQwdCT.webp            322.16 kB
+dist/assets/hotel-desierto-andino-C0nZBY6P.webp           330.16 kB
+dist/assets/actividad-isla-mujeres-C2D2bhRM.webp          335.35 kB
+dist/assets/hotel-costa-carioca-DpY3Pw0O.webp             341.64 kB
+dist/assets/hotel-riviera-maya--SlPLknC.webp              341.75 kB
+dist/assets/destino-rio-IbhJDtHe.webp                     343.80 kB
+dist/assets/hero-cusco-CNuWqr76.webp                      362.72 kB
+dist/assets/destino-atacama-LSIVJ-KV.webp                 378.68 kB
+dist/assets/actividad-machu-picchu-BUWG1PUh.webp          379.33 kB
+dist/assets/destino-buenos-aires-01YOOo5A.webp            383.55 kB
+dist/assets/hotel-valle-imperial-BHtw5mud.webp            386.29 kB
+dist/assets/destino-cartagena-BLRlzAZX.webp               389.66 kB
+dist/assets/actividad-castillo-san-felipe-CS3v-0Cg.webp   390.01 kB
+dist/assets/actividad-ciudad-amurallada-Cte5KlSk.webp     390.41 kB
+dist/assets/actividad-chichen-itza-DPtRfsF_.webp          395.40 kB
+dist/assets/actividad-copacabana-BbKv2Uxr.webp            397.11 kB
+dist/assets/destino-cusco-Cv3MWWrU.webp                   399.74 kB
+dist/assets/actividad-islas-rosario-lTmEz1BQ.webp         407.59 kB
+dist/assets/hotel-cartagena-colonial-tDg_tbzp.webp        408.29 kB
+dist/assets/actividad-cultura-cusco-CtFvyNC6.webp         415.19 kB
+dist/assets/actividad-teatro-colon-BniHQ8Km.webp          415.96 kB
+dist/assets/actividad-valle-sagrado-cwHWE2pF.webp         437.80 kB
+dist/assets/actividad-cenotes-Dg36TitV.webp               451.82 kB
+dist/assets/logo-horizonte-viajes-DDxGL4zU.png            460.59 kB
+dist/assets/actividad-caminito-BwQYDGoP.webp              465.98 kB
+dist/assets/decoracion-montanas-Du5mhMTG.png              636.74 kB
+dist/assets/index-DaFWcRyt.css                             46.33 kB │ gzip:   8.31 kB
+dist/assets/browser-njBtctSZ.js                           431.69 kB │ gzip: 163.73 kB
+dist/assets/index-CMTgRKZM.js                             498.72 kB │ gzip: 151.59 kB
+
+[32m✓ built in 247ms[39m
