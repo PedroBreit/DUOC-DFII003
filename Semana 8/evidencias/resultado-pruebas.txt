@@ -1,0 +1,29 @@
+
+> fitness-pedro-breit-pfy2202@1.0.0 test:coverage
+> jest --coverage --runInBand
+
+PASS src/tests/App.test.jsx
+PASS src/tests/Progreso.test.jsx
+PASS src/tests/services.test.js
+---------------------|---------|----------|---------|---------|-------------------
+File                 | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------|---------|----------|---------|---------|-------------------
+All files            |     100 |    94.35 |     100 |     100 |                   
+ src                 |     100 |      100 |     100 |     100 |                   
+  App.jsx            |     100 |      100 |     100 |     100 |                   
+ src/components      |     100 |    93.63 |     100 |     100 |                   
+  Catalogo.jsx       |     100 |    91.66 |     100 |     100 | 16                
+  Detalle.jsx        |     100 |    91.17 |     100 |     100 | 15-17,32          
+  Inicio.jsx         |     100 |    93.75 |     100 |     100 | 23                
+  Progreso.jsx       |     100 |      100 |     100 |     100 |                   
+  WorkoutCard.jsx    |     100 |      100 |     100 |     100 |                   
+ src/services        |     100 |      100 |     100 |     100 |                   
+  entrenamientos.js  |     100 |      100 |     100 |     100 |                   
+  progresoStorage.js |     100 |      100 |     100 |     100 |                   
+---------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 3 passed, 3 total
+Tests:       37 passed, 37 total
+Snapshots:   0 total
+Time:        5.365 s
+Ran all test suites.

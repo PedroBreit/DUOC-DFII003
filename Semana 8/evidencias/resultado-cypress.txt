@@ -1,0 +1,62 @@
+
+> fitness-pedro-breit-pfy2202@1.0.0 e2e
+> cypress run
+
+
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.21.2                                                                        │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.22.1 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          1 found (fitness.cy.js)                                                        │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  fitness.cy.js                                                                   (1 of 1)
+
+
+  FitTrack - flujos end-to-end
+    √ 1. carga el catálogo completo desde REST (560ms)
+    √ 2. filtra por categoría y búsqueda (780ms)
+    √ 3. abre detalle GraphQL y verifica repeticiones/calorías (396ms)
+    √ 4. registra una rutina como completada y conserva progreso (663ms)
+    √ 6. navega a la segunda página y abre una rutina nueva (453ms)
+    √ 5. informa cuando la búsqueda no tiene resultados (573ms)
+
+
+  6 passing (4s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     3 seconds                                                                        │
+  │ Spec Ran:     fitness.cy.js                                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  fitness.cy.js                            00:03        6        6        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        00:03        6        6        -        -        -  
+

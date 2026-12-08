@@ -1,0 +1,3 @@
+El archivo mockServiceWorker.js debe generarse con:
+  npx msw init public --save
+Una vez generado, puede versionarse para que la aplicacion inicie sin pasos extra.
