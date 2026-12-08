@@ -1,4 +1,4 @@
-# FitTrack — Semana 8 · Desarrollo Frontend II (PFY2202)
+﻿# FitTrack — Semana 8 · Desarrollo Frontend II (PFY2202)
 
 **Evaluación sumativa, forma B.** Aplicación React para explorar entrenamientos, consultar detalles y registrar rutinas completadas.
 
@@ -62,3 +62,9 @@ Instrucciones indican repositorio `fitness-nombre-apellido-siglaCurso`. Como est
 ## Nota sobre la ejecución
 
 Este paquete es código fuente listo para instalar, pero la ejecución de Jest, ESLint y Cypress aún debe verificarse en un entorno con acceso a npm. El mínimo requerido por instrucciones es 70% en Stmts/Funcs/Lines y el nivel máximo de la rúbrica exige 90%.
+
+
+## GitHub Pages
+
+[Acceder a FitTrack](https://pedrobreit.github.io/DUOC-DFII003/semana-08/)
+
